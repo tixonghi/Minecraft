@@ -1,0 +1,44 @@
+{
+  "imgui": {
+    "repository": "https://github.com/ocornut/imgui",
+    "tag": "v1.92.5",
+    "commit": "6d910d5487d11ca567b61c7824b0c78c569d62f0",
+    "archive_sha256": "138804e5d53207e8ce7ba9f8baf7ba31417b7b4b0549696d7ec913daf38d16c1",
+    "license": "MIT"
+  },
+  "minhook": {
+    "repository": "https://github.com/TsudaKageyu/minhook",
+    "tag": "v1.3.4",
+    "commit": "c3fcafdc10146beb5919319d0683e44e3c30d537",
+    "archive_sha256": "cdcb160f734d81bd4d235dfea79e3f5a661c8ef0ab74fa814272aa5449069034",
+    "license": "BSD-2-Clause"
+  },
+  "fonts": {
+    "SF-Pro-Display-Regular.otf": {
+      "source": "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg",
+      "sha256": "f1782b0e2b9be92a80d706926cda0cc36726853010a15a450e0d4aeaf5a319c8"
+    },
+    "SmallFonts.ttf": {
+      "source": "user-provided attachment",
+      "sha256": "81126eb33bfeef91afd0b099cc75e6b25257e5eecf1f97f5b5335ff5c2fbf5e1"
+    },
+    "SF-Pro-Display-Bold.otf": {
+      "source": "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg",
+      "sha256": "4572cbf9d57a279eb1b9e5cf02f556083352af102036067d7ed936ba2c237281"
+    },
+    "SF-Pro-Display-Semibold.otf": {
+      "source": "https://devimages-cdn.apple.com/design/resources/download/SF-Pro.dmg",
+      "sha256": "ff3e08c5c9086c10bd76aa822e8456804e6e920211ad573c3320784f9a87168b"
+    },
+    "CupertinoIcons.ttf": {
+      "source": "https://github.com/flutter/packages/tree/main/third_party/packages/cupertino_icons",
+      "sha256": "67c44fe9183b002e79dde7f6977e2988661c9a3e4a3c5fce968787efdbed823c"
+    }
+  },
+  "freetype": {
+    "repository": "https://github.com/freetype/freetype",
+    "tag": "VER-2-14-1",
+    "archive_sha256": "9ca6e4df3e5e2ccc4839ba55501e9168dbad7b32ef3b970cb681fd89479c75a3",
+    "license": "FTL"
+  }
+}

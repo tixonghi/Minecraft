@@ -1,0 +1,13 @@
+/build/
+/tools/
+/third_party/
+/dist/
+/artifacts/
+/.test-game/
+/.test-server/
+/research-cache/
+*.user
+*.pdb
+*.obj
+__pycache__/
+/musor/

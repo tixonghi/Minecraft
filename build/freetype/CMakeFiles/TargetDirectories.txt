@@ -1,0 +1,8 @@
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/freetype.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/package.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/package_source.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/edit_cache.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/rebuild_cache.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/list_install_components.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/install.dir
+C:/Users/OMEN/Downloads/Legit/build/freetype/CMakeFiles/install/local.dir

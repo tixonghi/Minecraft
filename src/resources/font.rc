@@ -1,0 +1,9 @@
+#include <windows.h>
+101 RCDATA "assets/fonts/Nunito-Bold.ttf"
+104 RCDATA "assets/fonts/SmallFonts.ttf"
+105 RCDATA "assets/fonts/SF-Pro-Display-Bold.otf"
+106 RCDATA "assets/items/atlas.png"
+107 RCDATA "assets/items/index.txt"
+108 RCDATA "assets/fonts/SF-Pro-Display-Semibold.otf"
+109 RCDATA "build/bridge/classes.bin"
+110 RCDATA "assets/fonts/CupertinoIcons.ttf"
